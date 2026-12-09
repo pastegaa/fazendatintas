@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Fazenda Tintas | Especialista em tintas desde 1998</title>
+<meta name="claude:search" content="Site de uma loja de tintas em Fazenda Rio Grande, Paraná. Apresenta a loja, categorias de produtos como tintas, texturas, massa corrida e ferramentas, e um botão para atendimento por WhatsApp. Visual azul-marinho com amarelo e faixas coloridas de rolo de pintura.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0c1e4a; --blue:#2147d6; --yellow:#ffc72c; --orange:#ff7a1a; --green:#19b35a; --red:#e8372c;
+  --bg:#f6f8fd; --surface:#ffffff; --text:#14213d; --muted:#4b587a; --line:#d9e0f0;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0a1330;--surface:#13204a;--text:#eef2ff;--muted:#a9b6dc;--line:#26376f;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0a1330;--surface:#13204a;--text:#eef2ff;--muted:#a9b6dc;--line:#26376f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Nunito Sans",system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05;margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+/* topo */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--navy);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-family:Anton,Impact,sans-serif;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.dot{width:26px;height:26px;border-radius:50%;background:conic-gradient(var(--red),var(--orange),var(--yellow),var(--green),var(--blue),var(--red))}
+header nav a{font-weight:800;font-size:15px;text-decoration:none;margin-left:20px;opacity:.9}
+header nav a:hover{color:var(--yellow)}
+@media(max-width:560px){header nav a.hide{display:none}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:10}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:72px 0 0;overflow:hidden}
+.hero h1{font-size:clamp(46px,9vw,92px);max-width:11ch;text-transform:uppercase}
+.hero h1 span{color:var(--yellow)}
+.hero p{max-width:46ch;font-size:19px;color:#d6defa;margin:22px 0 30px}
+.btn{display:inline-block;background:var(--yellow);color:#1b1500;font-weight:800;text-decoration:none;padding:15px 28px;border-radius:999px;font-size:17px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.stripes{margin-top:56px;display:flex;height:34px;transform:skewY(-2deg);transform-origin:left;animation:roll 1.1s cubic-bezier(.2,.8,.2,1) both}
+.stripes i{flex:1}
+@keyframes roll{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@media(prefers-reduced-motion:reduce){.stripes{animation:none}.btn{transition:none}html{scroll-behavior:auto}}
+
+section{padding:72px 0}
+h2{font-size:clamp(34px,6vw,54px);text-transform:uppercase;margin-bottom:18px}
+
+/* sobre */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.about p{color:var(--muted);margin:0 0 14px;max-width:60ch}
+.badge{background:var(--blue);color:#fff;border-radius:22px;padding:30px;text-align:center}
+.badge b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:64px;line-height:1;color:var(--yellow)}
+.badge span{font-weight:800}
+@media(max-width:700px){.about{grid-template-columns:1fr}}
+
+/* produtos */
+.products{background:var(--surface);border-block:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px;margin-top:30px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:0 0 20px;overflow:hidden}
+.card .sw{height:84px;margin-bottom:16px}
+.card h3{font-size:24px;padding:0 18px;text-transform:uppercase}
+.card p{margin:8px 18px 0;color:var(--muted);font-size:15.5px}
+
+/* contato */
+.cta{background:var(--navy);color:#fff;text-align:center}
+.cta p{color:#d6defa;max-width:48ch;margin:0 auto 28px}
+.wa{background:#25d366;color:#05260f;display:inline-flex;align-items:center;gap:12px;font-size:19px;padding:17px 34px}
+.wa svg{width:26px;height:26px;fill:currentColor}
+address{font-style:normal;margin-top:34px;color:#b9c5ee;font-size:15.5px}
+footer{background:#081433;color:#8fa0d6;text-align:center;font-size:14px;padding:20px 22px calc(20px + env(safe-area-inset-bottom,0px))}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><span class="dot"></span>Fazenda Tintas</a>
+    <nav><a class="hide" href="#sobre">A loja</a><a class="hide" href="#produtos">Produtos</a><a href="#contato">Contato</a></nav>
+  </div>
+</header>
+
+<main>
+<div class="hero" id="inicio">
+  <div class="wrap">
+    <h1>Dê cor ao seu <span>projeto</span></h1>
+    <p>Especialista em tintas desde 1998. Converse com quem realmente entende do assunto e leve a solução certa para a sua obra.</p>
+    <a class="btn js-wa" href="#contato">Falar no WhatsApp</a>
+  </div>
+  <div class="stripes" aria-hidden="true">
+    <i style="background:var(--red)"></i><i style="background:var(--orange)"></i><i style="background:var(--yellow)"></i><i style="background:var(--green)"></i><i style="background:var(--blue)"></i>
+  </div>
+</div>
+
+<section id="sobre">
+  <div class="wrap about">
+    <div>
+      <h2>Sobre a loja</h2>
+      <p>A Fazenda Tintas nasceu da experiência de quem trabalha com tintas desde 1998. Nosso foco é orientar cada cliente, do pintor profissional a quem vai pintar a casa pela primeira vez.</p>
+      <p>Trabalhamos com tintas, texturas, massa corrida e ferramentas, além de novidades para facilitar o seu trabalho. Você explica o que precisa e nós indicamos o produto e a quantidade certos.</p>
+    </div>
+    <div class="badge"><b>1998</b><span>Especialista em tintas</span></div>
+  </div>
+</section>
+
+<section class="products" id="produtos">
+  <div class="wrap">
+    <h2>Nossos produtos</h2>
+    <p style="color:var(--muted);margin:0;max-width:56ch">Uma seleção para pintura interna, externa e acabamento. Pergunte pelas linhas e promoções do mês.</p>
+    <div class="grid">
+      <article class="card"><div class="sw" style="background:var(--blue)"></div><h3>Tintas</h3><p>Linhas econômicas e premium para paredes internas e externas.</p></article>
+      <article class="card"><div class="sw" style="background:var(--orange)"></div><h3>Texturas</h3><p>Acabamentos decorativos para dar personalidade às paredes.</p></article>
+      <article class="card"><div class="sw" style="background:var(--yellow)"></div><h3>Massa corrida</h3><p>Preparo da superfície para um acabamento liso e uniforme.</p></article>
+      <article class="card"><div class="sw" style="background:var(--green)"></div><h3>Ferramentas</h3><p>Rolos, pincéis, bandejas e acessórios para pintar com qualidade.</p></article>
+      <article class="card"><div class="sw" style="background:linear-gradient(90deg,var(--red),var(--orange),var(--yellow),var(--green),var(--blue))"></div><h3>Cores sob medida</h3><p>Escolha a cor que você imaginou e nós preparamos para você.</p></article>
+      <article class="card"><div class="sw" style="background:var(--navy)"></div><h3>Novidades</h3><p>Lançamentos como pistolas de projeção e outros itens que agilizam a obra.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contato">
+  <div class="wrap">
+    <h2>Vamos conversar?</h2>
+    <p>Conte o que você vai pintar e receba orientação direto pelo WhatsApp.</p>
+    <a class="btn wa js-wa" href="#contato">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.4A10 10 0 1 0 12 2ZM8.4 7.3c-.3 0-.7.2-.9.6-.4.8-.3 1.9.9 3.6 1.200 1.800 2.800 2.900 4.400 3.400.9.300 1.700.1 2.100-.6.2-.4.2-.8 0-.9l-1.600-.8c-.2-.1-.4 0-.5.1l-.6.700c-1.100-.5-1.900-1.300-2.400-2.400l.6-.6c.1-.1.2-.3.1-.5l-.8-1.600c-.1-.2-.2-.3-.3-.3Z"/></svg>
+      Chamar no WhatsApp
+    </a>
+    <address>Avenida Nossa Senhora Aparecida, 947 · Santa Terezinha<br>Fazenda Rio Grande, PR</address>
+  </div>
+</section>
+</main>
+
+<footer>© Fazenda Tintas. Todos os direitos reservados.</footer>
+
+<script>
+  // Troque pelo número real da loja: código do país + DDD + número, só dígitos.
+  var WHATSAPP_NUMERO = "5541987558900";
+  var MENSAGEM = "Olá, acabei de ver o site e gostaria de um atendimento";
+  var url = "https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(MENSAGEM);
+  document.querySelectorAll(".js-wa").forEach(function(a){
+    a.href = url; a.target = "_blank"; a.rel = "noopener";
+  });
+</script>
+</body>
+</html>
